@@ -1,0 +1,5 @@
+__pycache__/
+.npm-cache/
+.tmp-package/
+node_modules/
+*.tgz
